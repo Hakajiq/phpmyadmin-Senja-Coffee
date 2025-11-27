@@ -1,0 +1,79 @@
+.hero-section {
+    background: linear-gradient(rgba(139, 69, 19, 0.7), rgba(139, 69, 19, 0.7)), 
+                url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1920&h=600&fit=crop') center/cover;
+    border-radius: 10px;
+    margin: 20px 0;
+    padding: 80px 0;
+}
+
+.card {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #8B4513 !important;
+}
+
+footer {
+    margin-top: 50px;
+}
+
+.table-responsive {
+    border-radius: 5px;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background-color: #8B4513;
+    border-color: #8B4513;
+}
+
+.btn-primary:hover {
+    background-color: #654321;
+    border-color: #654321;
+}
+
+.text-primary {
+    color: #8B4513 !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255,255,255,0.9);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #8B4513;
+}
+
+/* Cart item styles /
+.cart-item-image {
+    height: 150px;
+    object-fit: cover;
+}
+
+.order-card {
+    border-left: 4px solid #8B4513;
+}
+
+/ Menu card improvements */
+.menu-card {
+    transition: all 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+Image
